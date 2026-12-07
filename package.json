@@ -1,0 +1,24 @@
+{
+  "name": "strawberry-watch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "監控菓森林草莓大福開賣時間與各取貨日庫存，透過 Telegram 通知",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ken-ChangCK/strawberry-watch.git"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "playwright": "^1.65.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
