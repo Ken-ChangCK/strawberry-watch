@@ -64,6 +64,7 @@ export interface VariantRef {
 export type WatchEvent =
   | (EventBase & {
       type: "snapshotBaseline";
+      title: string;
       availableStartTime: string | null;
       fields: TrackedFields;
       variants: VariantView[];

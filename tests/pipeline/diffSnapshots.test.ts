@@ -21,6 +21,7 @@ describe("diffSnapshots", () => {
       observedAt: OBSERVED_AT,
       fromHash: null,
       toHash: "h1",
+      title: "草莓大福8入",
       availableStartTime: "2026-12-07T10:00:00.000Z",
       fields: { maxOrderQuantity: 2, priceCents: 650, status: "active", schedulePublishAt: "2027-04-01T10:00:00.000Z" },
     });

@@ -73,6 +73,7 @@ export function diffSnapshots(previous: ObservedSnapshot | null, current: Observ
       withMeta(
         {
           type: "snapshotBaseline",
+          title: current.product.title,
           availableStartTime: current.product.availableStartTime,
           fields: toTrackedFields(current.product),
           variants: current.product.variants.map((variant) => ({ ...variant })),
