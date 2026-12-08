@@ -5,6 +5,7 @@ const DISPLAY_TIME_ZONE = "Asia/Taipei";
 
 /** 追蹤欄位的顯示名稱 */
 const FIELD_LABELS: Record<TrackedFieldName, string> = {
+  title: "標題",
   maxOrderQuantity: "每單上限",
   priceCents: "售價",
   schedulePublishAt: "排程上下架時間",
@@ -45,14 +46,15 @@ export function formatEventMessage(event: WatchEvent): string | null {
   switch (event.type) {
     case "snapshotBaseline": {
       const inStock = event.variants.filter((variant) => variant.quantity > 0).length;
-      return [
-        `👀 開始監控：${event.title}`,
-        `開賣時間：${formatTaipeiTime(event.availableStartTime)}`,
-        `取貨日：${event.variants.length} 個，有貨 ${inStock} 個`,
-      ].join("\n");
+      const saleLine = event.availableEndTime
+        ? `開賣時段：${formatTaipeiTime(event.availableStartTime)} – ${formatTaipeiTime(event.availableEndTime)}`
+        : `開賣時間：${formatTaipeiTime(event.availableStartTime)}`;
+      return [`👀 開始監控：${event.title}`, saleLine, `取貨日：${event.variants.length} 個，有貨 ${inStock} 個`].join("\n");
     }
     case "saleScheduleChanged":
       return `📅 開賣時間更新：${formatTaipeiTime(event.from)} → ${formatTaipeiTime(event.to)}`;
+    case "saleEndChanged":
+      return `🕕 開賣結束時間更新：${formatTaipeiTime(event.from)} → ${formatTaipeiTime(event.to)}`;
     case "variantAdded":
       return `🆕 新取貨日上架：${event.variant.name}（剩 ${event.variant.quantity}）`;
     case "variantQuantityChanged":

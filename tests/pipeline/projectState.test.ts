@@ -19,6 +19,8 @@ describe("projectState", () => {
     const first = snapshot("h1");
     const second = snapshot("h2", (product) => {
       product.availableStartTime = "2026-12-14T10:00:00.000Z";
+      product.availableEndTime = "2026-12-14T22:00:00.000Z";
+      product.title = "【5盒組】草莓大福8入";
       product.status = "draft";
       product.variants[0].quantity = 10;
       product.variants.splice(11, 1);
@@ -38,7 +40,9 @@ describe("projectState", () => {
     expect(state.lastHash).toBe("h3");
     expect(state.lastObservedAt).toBe("2026-12-08T01:30:00.000Z");
     expect(state.availableStartTime).toBe("2026-12-14T10:00:00.000Z");
+    expect(state.availableEndTime).toBe("2026-12-14T22:00:00.000Z");
     expect(state.fields?.status).toBe("draft");
+    expect(state.fields?.title).toBe("【5盒組】草莓大福8入");
     expect(Object.keys(state.variants)).toHaveLength(12);
     expect(state.variants["6b12308c51e8f6000f7d2867"]).toEqual({ name: "12/9 / 5", quantity: 3 });
     expect(state.variants["new-key"]).toEqual({ name: "12/21 / 5", quantity: 4 });

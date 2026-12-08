@@ -27,6 +27,7 @@ describe("parseRawProduct", () => {
     expect(product).toMatchObject({
       title: "草莓大福8入",
       availableStartTime: "2026-12-07T10:00:00.000Z",
+      availableEndTime: null,
       schedulePublishAt: "2027-04-01T10:00:00.000Z",
       status: "active",
       maxOrderQuantity: 2,
@@ -45,10 +46,12 @@ describe("parseRawProduct", () => {
   it("可選欄位為 null 或缺少時轉為 null", () => {
     const raw = loadSnapshot();
     raw.available_start_time = null;
+    raw.available_end_time = "2026-12-08T22:00:00.000Z";
     delete raw.schedule_publish_at;
     delete raw.summary_translations;
     const product = parseRawProduct(raw);
     expect(product.availableStartTime).toBeNull();
+    expect(product.availableEndTime).toBe("2026-12-08T22:00:00.000Z");
     expect(product.schedulePublishAt).toBeNull();
     expect(product.summary).toBeNull();
   });

@@ -65,6 +65,29 @@ describe("planNotifications 事件通知", () => {
   });
 });
 
+describe("planNotifications 開賣結束時間與標題（Spec v4）", () => {
+  it("結束時間與標題變更發出靜音通知", () => {
+    const changed = structuredClone(base.product);
+    changed.availableEndTime = "2026-12-08T22:00:00.000Z";
+    changed.title = "【5盒組】草莓大福8入";
+    const events = diffSnapshots(base, { hash: "h2", product: changed }, { observedAt: "2026-12-08T12:00:00.000Z" });
+    const messages = planNotifications({ events, runs: [], sentKeys: new Set(), hasLegacyState: true });
+    expect(messages.map(({ text, silent }) => ({ text, silent }))).toEqual([
+      { text: "🕕 開賣結束時間更新：未設定 → 12/9（三）06:00", silent: true },
+      { text: "✏️ 標題變更：草莓大福8入 → 【5盒組】草莓大福8入", silent: true },
+    ]);
+  });
+
+  it("baseline 已設定結束時間時顯示開賣時段起訖", () => {
+    const product = structuredClone(base.product);
+    product.availableStartTime = "2026-12-08T10:00:00.000Z";
+    product.availableEndTime = "2026-12-08T22:00:00.000Z";
+    const events = diffSnapshots(null, { hash: "h1", product }, { observedAt: "2026-12-08T12:00:00.000Z" });
+    const [message] = planNotifications({ events, runs: [], sentKeys: new Set(), hasLegacyState: false });
+    expect(message.text).toContain("開賣時段：12/8（二）18:00 – 12/9（三）06:00");
+  });
+});
+
 describe("planNotifications 異常告警", () => {
   const noEvents = { events: [], sentKeys: new Set<string>(), hasLegacyState: true };
 

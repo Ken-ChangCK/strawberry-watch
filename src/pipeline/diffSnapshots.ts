@@ -20,6 +20,7 @@ const SUMMARY_HASH_LENGTH = 16;
 
 /** 依事件輸出順序排列的追蹤欄位 */
 const TRACKED_FIELD_NAMES: TrackedFieldName[] = [
+  "title",
   "maxOrderQuantity",
   "priceCents",
   "schedulePublishAt",
@@ -35,6 +36,7 @@ export function hashSummary(summary: string | null): string | null {
 /** 從 ProductView 取出追蹤欄位 */
 export function toTrackedFields(product: ProductView): TrackedFields {
   return {
+    title: product.title,
     maxOrderQuantity: product.maxOrderQuantity,
     priceCents: product.priceCents,
     schedulePublishAt: product.schedulePublishAt,
@@ -52,7 +54,7 @@ type EventPayload = WatchEvent extends infer Event
 /**
  * 比對兩個連續快照，產生領域事件（純函數）。
  * - `previous` 為 null 時只產生 `snapshotBaseline`
- * - 事件順序：開賣時間 → 追蹤欄位 → 新增取貨日 → 數量變化 → 移除取貨日
+ * - 事件順序：開賣時間 → 開賣結束時間 → 追蹤欄位 → 新增取貨日 → 數量變化 → 移除取貨日
  * - 事件 id 由觀測時間、前後 hash、類型與主體 key 算出：replay 時相同；
  *   同一組前後 hash 在不同時間重複出現（例如釋出 → 售完 → 再釋出）時也不會撞 id
  */
@@ -75,6 +77,7 @@ export function diffSnapshots(previous: ObservedSnapshot | null, current: Observ
           type: "snapshotBaseline",
           title: current.product.title,
           availableStartTime: current.product.availableStartTime,
+          availableEndTime: current.product.availableEndTime,
           fields: toTrackedFields(current.product),
           variants: current.product.variants.map((variant) => ({ ...variant })),
         },
@@ -90,6 +93,9 @@ export function diffSnapshots(previous: ObservedSnapshot | null, current: Observ
 
   if (before.availableStartTime !== after.availableStartTime) {
     events.push(withMeta({ type: "saleScheduleChanged", from: before.availableStartTime, to: after.availableStartTime }, ""));
+  }
+  if (before.availableEndTime !== after.availableEndTime) {
+    events.push(withMeta({ type: "saleEndChanged", from: before.availableEndTime, to: after.availableEndTime }, ""));
   }
 
   const fieldsBefore = toTrackedFields(before);

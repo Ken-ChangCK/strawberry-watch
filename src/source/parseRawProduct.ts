@@ -25,6 +25,7 @@ export function parseRawProduct(raw: unknown): ProductView {
   return {
     title: product.title_translations[DISPLAY_LOCALE] ?? "",
     availableStartTime: product.available_start_time ?? null,
+    availableEndTime: product.available_end_time ?? null,
     schedulePublishAt: product.schedule_publish_at ?? null,
     status: product.status,
     maxOrderQuantity: product.max_order_quantity ?? null,

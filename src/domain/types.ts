@@ -15,6 +15,8 @@ export interface ProductView {
   title: string;
   /** 開賣時間 (ISO 8601)，未設定為 null */
   availableStartTime: string | null;
+  /** 開賣結束時間 (ISO 8601)，未設定為 null */
+  availableEndTime: string | null;
   /** 排程上架或下架時間 (ISO 8601)，未設定為 null */
   schedulePublishAt: string | null;
   status: string;
@@ -32,6 +34,8 @@ export const EVENT_SCHEMA_VERSION = 1;
 
 /** 會產生 `productFieldChanged` 的商品欄位 */
 export interface TrackedFields {
+  /** 繁中標題 */
+  title: string;
   maxOrderQuantity: number | null;
   priceCents: number | null;
   schedulePublishAt: string | null;
@@ -66,10 +70,12 @@ export type WatchEvent =
       type: "snapshotBaseline";
       title: string;
       availableStartTime: string | null;
+      availableEndTime: string | null;
       fields: TrackedFields;
       variants: VariantView[];
     })
   | (EventBase & { type: "saleScheduleChanged"; from: string | null; to: string | null })
+  | (EventBase & { type: "saleEndChanged"; from: string | null; to: string | null })
   | (EventBase & { type: "variantAdded"; variant: VariantView })
   | (EventBase & { type: "variantRemoved"; variant: VariantRef; lastQuantity: number })
   | (EventBase & { type: "variantQuantityChanged"; variant: VariantRef; from: number; to: number })
@@ -94,6 +100,7 @@ export interface ProjectedState {
   lastHash: string | null;
   lastObservedAt: string | null;
   availableStartTime: string | null;
+  availableEndTime: string | null;
   fields: TrackedFields | null;
   /** 依 variation key 索引的取貨日 */
   variants: Record<string, { name: string; quantity: number }>;

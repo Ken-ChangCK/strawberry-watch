@@ -21,6 +21,7 @@ const variationSchema = z.looseObject({
 export const shoplineProductSchema = z.looseObject({
   title_translations: translationsSchema,
   available_start_time: optionalDateTimeSchema,
+  available_end_time: optionalDateTimeSchema,
   schedule_publish_at: optionalDateTimeSchema,
   status: z.string(),
   max_order_quantity: z.number().int().nullish(),

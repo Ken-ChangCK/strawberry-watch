@@ -5,6 +5,7 @@ export const EMPTY_STATE: ProjectedState = {
   lastHash: null,
   lastObservedAt: null,
   availableStartTime: null,
+  availableEndTime: null,
   fields: null,
   variants: {},
 };
@@ -20,6 +21,7 @@ export function applyEvent(state: ProjectedState, event: WatchEvent): ProjectedS
   switch (event.type) {
     case "snapshotBaseline":
       next.availableStartTime = event.availableStartTime;
+      next.availableEndTime = event.availableEndTime;
       next.fields = { ...event.fields };
       next.variants = Object.fromEntries(
         event.variants.map((variant) => [variant.key, { name: variant.name, quantity: variant.quantity }]),
@@ -27,6 +29,9 @@ export function applyEvent(state: ProjectedState, event: WatchEvent): ProjectedS
       break;
     case "saleScheduleChanged":
       next.availableStartTime = event.to;
+      break;
+    case "saleEndChanged":
+      next.availableEndTime = event.to;
       break;
     case "productFieldChanged":
       if (next.fields) next.fields = { ...next.fields, [event.field]: event.to };

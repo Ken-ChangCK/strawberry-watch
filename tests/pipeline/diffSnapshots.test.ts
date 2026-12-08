@@ -23,7 +23,8 @@ describe("diffSnapshots", () => {
       toHash: "h1",
       title: "草莓大福8入",
       availableStartTime: "2026-12-07T10:00:00.000Z",
-      fields: { maxOrderQuantity: 2, priceCents: 650, status: "active", schedulePublishAt: "2027-04-01T10:00:00.000Z" },
+      availableEndTime: null,
+      fields: { title: "草莓大福8入", maxOrderQuantity: 2, priceCents: 650, status: "active", schedulePublishAt: "2027-04-01T10:00:00.000Z" },
     });
     expect(events[0].type === "snapshotBaseline" && events[0].variants).toHaveLength(12);
   });
@@ -32,10 +33,12 @@ describe("diffSnapshots", () => {
     expect(diffSnapshots(snapshot("h1"), snapshot("h1"), { observedAt: OBSERVED_AT })).toEqual([]);
   });
 
-  it("產生全部事件類型，順序為開賣時間、欄位、新增、數量、移除", () => {
+  it("產生全部事件類型，順序為開賣時間、結束時間、欄位、新增、數量、移除", () => {
     const previous = snapshot("h1");
     const current = snapshot("h2", (product) => {
       product.availableStartTime = "2026-12-14T10:00:00.000Z";
+      product.availableEndTime = "2026-12-14T22:00:00.000Z";
+      product.title = "【5盒組】草莓大福8入";
       product.maxOrderQuantity = 1;
       product.variants[0].quantity = 10;
       product.variants.splice(11, 1);
@@ -44,16 +47,20 @@ describe("diffSnapshots", () => {
     const events = diffSnapshots(previous, current, { observedAt: OBSERVED_AT });
     expect(events.map((event) => event.type)).toEqual([
       "saleScheduleChanged",
+      "saleEndChanged",
+      "productFieldChanged",
       "productFieldChanged",
       "variantAdded",
       "variantQuantityChanged",
       "variantRemoved",
     ]);
     expect(events[0]).toMatchObject({ from: "2026-12-07T10:00:00.000Z", to: "2026-12-14T10:00:00.000Z" });
-    expect(events[1]).toMatchObject({ field: "maxOrderQuantity", from: 2, to: 1 });
-    expect(events[2]).toMatchObject({ variant: { key: "new-key", quantity: 10 } });
-    expect(events[3]).toMatchObject({ variant: { key: "6b12308c51e8f6000f7d2867", name: "12/9 / 5" }, from: 0, to: 10 });
-    expect(events[4]).toMatchObject({ variant: { name: "12/20 / 5" }, lastQuantity: 0 });
+    expect(events[1]).toMatchObject({ from: null, to: "2026-12-14T22:00:00.000Z" });
+    expect(events[2]).toMatchObject({ field: "title", from: "草莓大福8入", to: "【5盒組】草莓大福8入" });
+    expect(events[3]).toMatchObject({ field: "maxOrderQuantity", from: 2, to: 1 });
+    expect(events[4]).toMatchObject({ variant: { key: "new-key", quantity: 10 } });
+    expect(events[5]).toMatchObject({ variant: { key: "6b12308c51e8f6000f7d2867", name: "12/9 / 5" }, from: 0, to: 10 });
+    expect(events[6]).toMatchObject({ variant: { name: "12/20 / 5" }, lastQuantity: 0 });
     for (const event of events) {
       expect(event).toMatchObject({ fromHash: "h1", toHash: "h2", observedAt: OBSERVED_AT, schemaVersion: 1 });
     }

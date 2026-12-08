@@ -37,7 +37,7 @@ export function planNotifications(input: NotificationRuleInput): PlannedNotifica
   for (const event of input.events) {
     if (event.type === "snapshotBaseline" && input.hasLegacyState) continue;
     const text = formatEventMessage(event);
-    if (text) push({ key: `event:${event.id}`, text, silent: false });
+    if (text) push({ key: `event:${event.id}`, text, silent: isSilentEvent(event) });
   }
 
   const trailing = findFailureStreak(input.runs, input.runs.length - 1);
@@ -58,6 +58,14 @@ export function planNotifications(input: NotificationRuleInput): PlannedNotifica
     }
   }
   return planned;
+}
+
+/**
+ * 資訊性事件改為靜音通知。
+ * TODO: T6 依 Spec R4 完成全部分級（開賣時間更新、其餘欄位變動也改靜音）
+ */
+function isSilentEvent(event: WatchEvent): boolean {
+  return event.type === "saleEndChanged" || (event.type === "productFieldChanged" && event.field === "title");
 }
 
 /** 觀測失敗（通知失敗不算，因為觀測本身成功） */
