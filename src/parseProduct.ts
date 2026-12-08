@@ -1,4 +1,8 @@
 import type { ProductSnapshot, VariantStock } from "src/types.js";
+import { sliceJsonObject } from "src/source/extractProductJson.js";
+
+/** @deprecated T13 移除；改用 `src/source/extractProductJson.ts` */
+export { sliceJsonObject };
 
 /** Shopline 商品頁把商品資料嵌在這段 inline script 之後 */
 const PRODUCT_MARKER = "app.value('product', ";
@@ -13,33 +17,6 @@ interface ShoplineProduct {
   title_translations?: Record<string, string>;
   available_start_time?: string | null;
   variations?: ShoplineVariation[];
-}
-
-/**
- * 從 `start`（必須是 `{`）開始，找出對應的 JSON 物件字串。
- * 會略過字串內的大括號與跳脫字元。
- */
-export function sliceJsonObject(text: string, start: number): string {
-  if (text[start] !== "{") {
-    throw new Error("JSON object must start with '{'");
-  }
-  let depth = 0;
-  let inString = false;
-  for (let index = start; index < text.length; index++) {
-    const char = text[index];
-    if (inString) {
-      if (char === "\\") index++;
-      else if (char === '"') inString = false;
-      continue;
-    }
-    if (char === '"') inString = true;
-    else if (char === "{") depth++;
-    else if (char === "}") {
-      depth--;
-      if (depth === 0) return text.slice(start, index + 1);
-    }
-  }
-  throw new Error("Unterminated JSON object");
 }
 
 /** 解析商品頁 HTML，取出開賣時間與各規格庫存 */

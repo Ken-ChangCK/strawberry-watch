@@ -1,0 +1,1362 @@
+{
+  "_id": "691298de96110a000a668eb5",
+  "owner_id": "68e77634ebfbd4003e41bc3d",
+  "field_titles": [
+    {
+      "key": "custom",
+      "name_translations": {
+        "zh-hant": "日期"
+      },
+      "index": 0,
+      "selectorEnabled": false
+    },
+    {
+      "key": "custom",
+      "name_translations": {
+        "zh-hant": "盒數"
+      },
+      "index": 1,
+      "selectorEnabled": false
+    }
+  ],
+  "hide_price": false,
+  "same_price": false,
+  "location_id": "",
+  "sku": "3003-1",
+  "brand": "",
+  "mpn": "",
+  "gtin": "",
+  "summary_translations": {
+    "zh-hant": "5盒/組，每單上限2組。\n訂單異動需整筆取消並酌收250元/組訂單處理費，請於出貨前一日18:00前來電告知。"
+  },
+  "title_translations": {
+    "zh-hant": "草莓大福8入"
+  },
+  "unlimited_quantity": false,
+  "out_of_stock_orderable": false,
+  "price": {
+    "cents": 650,
+    "currency_symbol": "NT$",
+    "currency_iso": "TWD",
+    "label": "NT$650",
+    "dollars": 650
+  },
+  "price_sale": null,
+  "max_order_quantity": 2,
+  "status": "active",
+  "supplier_id": "",
+  "seo_keywords": "",
+  "is_preorder": false,
+  "preorder_note_translations": {},
+  "stock_ids": [
+    "691298de96110a000a668ee9"
+  ],
+  "weight": 0,
+  "subscription_enabled": false,
+  "subscription_period_type": "day",
+  "subscription_period_duration": 7,
+  "subscription_recurring_count_limit": -1,
+  "schedule_publish_at": "2027-04-01T10:00:00.000Z",
+  "gender": "unisex",
+  "age_group": "all_ages",
+  "adult": "no",
+  "condition": "new",
+  "amazon_url": "",
+  "amazon_asin": "",
+  "taxable": false,
+  "price_max": {
+    "cents": 3250,
+    "currency_symbol": "NT$",
+    "currency_iso": "TWD",
+    "label": "NT$3,250",
+    "dollars": 3250
+  },
+  "member_price_max": {
+    "cents": 3250,
+    "currency_symbol": "NT$",
+    "currency_iso": "TWD",
+    "label": "NT$3,250",
+    "dollars": 3250
+  },
+  "addon_product_priorities": {},
+  "blacklisted_delivery_option_ids": [
+    "69003b445c2bb30018e71eb2",
+    "68f43f440365590014be6aa2",
+    "69003ae2c6e6d20016f234cb"
+  ],
+  "blacklisted_payment_ids": [
+    "69008fb45707d50012c7ddef"
+  ],
+  "blacklisted_feed_channels": [],
+  "related_product_ids": [],
+  "is_excluded_promotion": false,
+  "created_by": "admin",
+  "root_product_id": "691298de96110a000a668eb6",
+  "feed_category": {},
+  "retail_status": "draft",
+  "type": "product",
+  "feed_variations": {
+    "color": "",
+    "size": "",
+    "custom": {},
+    "material": ""
+  },
+  "member_price": null,
+  "lowest_member_price": {
+    "cents": 3250,
+    "currency_symbol": "NT$",
+    "currency_iso": "TWD",
+    "label": "NT$3,250",
+    "dollars": 3250
+  },
+  "available_start_time": "2026-12-07T10:00:00.000Z",
+  "available_end_time": null,
+  "is_reminder_active": false,
+  "flash_price_sets": [],
+  "pos_category_ids": [],
+  "media": [
+    {
+      "images": {
+        "original": {
+          "width": 1567,
+          "height": 1045,
+          "url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e1e5bef5a94ddf400/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+        }
+      },
+      "_id": "69ca2e7e1e5bef5a94ddf400",
+      "alt_translations": {},
+      "blurhash": "",
+      "detail_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e1e5bef5a94ddf400/2000x.webp?source_format=jpg",
+      "default_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e1e5bef5a94ddf400/400x.webp?source_format=jpg",
+      "thumb_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e1e5bef5a94ddf400/400x.webp?source_format=jpg"
+    },
+    {
+      "images": {
+        "original": {
+          "width": 1567,
+          "height": 1045,
+          "url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e7685f619ba9f41d3/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+        }
+      },
+      "_id": "69ca2e7e7685f619ba9f41d3",
+      "alt_translations": {},
+      "blurhash": "",
+      "detail_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e7685f619ba9f41d3/2000x.webp?source_format=jpg",
+      "default_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e7685f619ba9f41d3/400x.webp?source_format=jpg",
+      "thumb_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e7685f619ba9f41d3/400x.webp?source_format=jpg"
+    },
+    {
+      "images": {
+        "original": {
+          "width": 1567,
+          "height": 1045,
+          "url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e81676e7d5a50d19b/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+        }
+      },
+      "_id": "69ca2e7e81676e7d5a50d19b",
+      "alt_translations": {},
+      "blurhash": "",
+      "detail_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e81676e7d5a50d19b/2000x.webp?source_format=jpg",
+      "default_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e81676e7d5a50d19b/400x.webp?source_format=jpg",
+      "thumb_image_url": "https://shoplineimg.com/68e77634ebfbd4003e41bc3d/69ca2e7e81676e7d5a50d19b/400x.webp?source_format=jpg"
+    }
+  ],
+  "cover_media_array": [
+    {
+      "_id": "69ca2e7e1e5bef5a94ddf400",
+      "original_image_url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e1e5bef5a94ddf400/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+    },
+    {
+      "_id": "69ca2e7e7685f619ba9f41d3",
+      "original_image_url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e7685f619ba9f41d3/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+    },
+    {
+      "_id": "69ca2e7e81676e7d5a50d19b",
+      "original_image_url": "https://img.shoplineapp.com/media/image_clips/69ca2e7e81676e7d5a50d19b/original.jpg?1774857853=&owner_id=68e77634ebfbd4003e41bc3d"
+    }
+  ],
+  "variations": [
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1209",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/9",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2867",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8703b"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8703b",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/9",
+            "en": ""
+          },
+          "name": "12/9"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "323494186762",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87016",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "en": "Primary",
+          "zh-hant": "預設倉庫",
+          "zh-cn": "预设仓库"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87023"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1210",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/10",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2869",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8703d"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8703d",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/10",
+            "en": ""
+          },
+          "name": "12/10"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "777712941570",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87017",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87025"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1211",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/11",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d286b",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8703f"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8703f",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/11",
+            "en": ""
+          },
+          "name": "12/11"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "249104224386",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87018",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87027"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1212",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/12",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d286d",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87041"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87041",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/12",
+            "en": ""
+          },
+          "name": "12/12"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "180457917493",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87019",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "en": "Primary",
+          "zh-hant": "預設倉庫",
+          "zh-cn": "预设仓库"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87029"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1213",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/13",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d286f",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87043"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87043",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/13",
+            "en": ""
+          },
+          "name": "12/13"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "915463974933",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701a",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb8702b"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1214",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/14",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2871",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87045"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87045",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/14",
+            "en": ""
+          },
+          "name": "12/14"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "224279865393",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701b",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb8702d"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1215",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/15",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2873",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87047"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87047",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/15",
+            "en": ""
+          },
+          "name": "12/15"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "577731938896",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701c",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb8702f"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1216",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/16",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2875",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87049"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87049",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/16",
+            "en": ""
+          },
+          "name": "12/16"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "150040177790",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701d",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "en": "Primary",
+          "zh-hant": "預設倉庫",
+          "zh-cn": "预设仓库"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87031"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1217",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/17",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2877",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8704b"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8704b",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/17",
+            "en": ""
+          },
+          "name": "12/17"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "571576214703",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701e",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "en": "Primary",
+          "zh-hant": "預設倉庫",
+          "zh-cn": "预设仓库"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87033"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1218",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/18",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d2879",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8704d"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8704d",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/18",
+            "en": ""
+          },
+          "name": "12/18"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "272828264885",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb8701f",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87035"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1219",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/19",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d287b",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb8704f"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb8704f",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/19",
+            "en": ""
+          },
+          "name": "12/19"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "038689540812",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87020",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "en": "Primary",
+          "zh-hant": "預設倉庫",
+          "zh-cn": "预设仓库"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87037"
+    },
+    {
+      "price": {
+        "cents": 3250,
+        "currency_symbol": "NT$",
+        "currency_iso": "TWD",
+        "label": "NT$3,250",
+        "dollars": 3250
+      },
+      "location_id": "",
+      "sku": "3003-1-1220",
+      "fields_translations": {
+        "en": [
+          "",
+          ""
+        ],
+        "zh-hant": [
+          "12/20",
+          "5"
+        ]
+      },
+      "key": "6b12308c51e8f6000f7d287d",
+      "media_id": "",
+      "stock_ids": [
+        "6b12308ca3f668d4afb87051"
+      ],
+      "price_sale": null,
+      "weight": 0,
+      "feed_variations": {
+        "color": "",
+        "size": "",
+        "custom": {
+          "zh-hant": "5"
+        },
+        "material": ""
+      },
+      "quantity": 0,
+      "stock_id": "6b12308ca3f668d4afb87051",
+      "member_price": null,
+      "fields": [
+        {
+          "name_translations": {
+            "zh-hant": "12/20",
+            "en": ""
+          },
+          "name": "12/20"
+        },
+        {
+          "name_translations": {
+            "zh-hant": "5",
+            "en": ""
+          },
+          "name": "5"
+        }
+      ],
+      "media": null,
+      "mpn": "",
+      "gtin": "401584658421",
+      "variant_option_ids": [
+        "6b12308ca3f668d4afb87021",
+        "6b0d3e708c91da8a6cad1a6f"
+      ],
+      "product_price_tiers": {
+        "68edec4c05feb40016916c5e": {
+          "cents": 0,
+          "currency_symbol": "",
+          "currency_iso": "",
+          "label": "",
+          "dollars": 0
+        }
+      },
+      "retail_price": null,
+      "warehouse": {
+        "_id": "68e7776fd346990028351cf4",
+        "name_translations": {
+          "ja": "デフォルトの倉庫",
+          "zh-cn": "预设仓库",
+          "zh-hant": "預設倉庫",
+          "en": "Primary"
+        }
+      },
+      "max_order_quantity": 2,
+      "preorder_limit": -1,
+      "root_product_variation_id": "6b12308ca3f668d4afb87039"
+    }
+  ],
+  "variant_options": [
+    {
+      "key": "6b12308ca3f668d4afb87016",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/9"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb87017",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/10"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb87018",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/11"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb87019",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/12"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701a",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/13"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701b",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/14"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701c",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/15"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701d",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/16"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701e",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/17"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb8701f",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/18"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb87020",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/19"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b12308ca3f668d4afb87021",
+      "media_id": "",
+      "index": 0,
+      "name_translations": {
+        "zh-hant": "12/20"
+      },
+      "type": "custom",
+      "media": null
+    },
+    {
+      "key": "6b0d3e708c91da8a6cad1a6f",
+      "media_id": "",
+      "index": 1,
+      "name_translations": {
+        "zh-hant": "5"
+      },
+      "type": "custom",
+      "media": null
+    }
+  ],
+  "addon_promotions": "",
+  "retail_price": null,
+  "quantity": 0,
+  "stock_id": "",
+  "warehouse": null,
+  "is_stock_shared": false,
+  "wish_list_items": [],
+  "product_price_tiers": [
+    {
+      "membership_tier_id": "68edec4c05feb40016916c5e",
+      "member_price": null
+    }
+  ],
+  "link": {
+    "_id": "691298dfa8aa80000cf836ff",
+    "status": "active",
+    "type": "product",
+    "section": "seo",
+    "owner_id": "68e77634ebfbd4003e41bc3d",
+    "value_id": "691298de96110a000a668eb5",
+    "name_translations": {},
+    "image_id": ""
+  },
+  "filter_tags": [],
+  "labels": [],
+  "bundle_set": null,
+  "sold_out": false,
+  "child_products": [],
+  "identifier_exists": true,
+  "price_range": "NT$3,250",
+  "member_price_range": "NT$3,250",
+  "tax_type": "",
+  "oversea_tax_type": "",
+  "preorder_limit": -1,
+  "total_orderable_quantity": 0,
+  "cart_tag": {
+    "_id": "",
+    "name_translations": {},
+    "priority": 0
+  },
+  "allow_gift": false,
+  "frozen_flag": 0
+}
