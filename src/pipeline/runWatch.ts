@@ -90,6 +90,7 @@ export async function runWatch(deps: WatchDeps): Promise<WatchResult> {
       runs: [...(await store.readRuns()), run],
       sentKeys: new Set((await store.readNotifications()).map((record) => record.key)),
       hasLegacyState: await store.hasLegacyState(),
+      now: startedAt,
     });
     if (planned.length > 0) {
       try {
