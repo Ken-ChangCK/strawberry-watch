@@ -3,11 +3,11 @@ import { defineConfig } from "vitest/config";
 
 export default defineConfig({
   resolve: {
-    // Vitest 不會讀 tsconfig 的 paths：把 `src/<path>.js` 對應到 `src/<path>.ts`
+    // Vitest 不會讀 tsconfig 的 paths：把 `src/<path>.js`、`tests/<path>.js` 對應到 `.ts`
     alias: [
       {
-        find: /^src\/(.*)\.js$/,
-        replacement: fileURLToPath(new URL("./src/$1.ts", import.meta.url)),
+        find: /^(src|tests)\/(.*)\.js$/,
+        replacement: fileURLToPath(new URL("./$1/$2.ts", import.meta.url)),
       },
     ],
   },

@@ -213,7 +213,7 @@ Depends:
 
 - 新增：`src/domain/types.ts`（`ProductView`、`WatchEvent` 各型別、`ProjectedState`；每筆事件含 `schemaVersion`、`id`、`observedAt`、`fromHash`、`toHash`）
 - 新增：`src/pipeline/normalize.ts`（`canonicalize(value, volatileFields)`、`computeContentHash()`；`VOLATILE_FIELDS` 常數，初始為空陣列）
-- 新增：`src/pipeline/diffSnapshots.ts`（`diffSnapshots(previous, current, context)` → 事件；涵蓋 Spec 事件表全部 6 種；事件 id = SHA-256(toHash, type, 主體 key)）
+- 新增：`src/pipeline/diffSnapshots.ts`（`diffSnapshots(previous, current, context)` → 事件；涵蓋 Spec 事件表全部 6 種；事件 id = SHA-256(observedAt, fromHash, toHash, type, 主體 key)，見 Spec 事件模型）
 - 新增：`src/pipeline/projectState.ts`（`projectState(events)` → state）
 - 測試：`tests/pipeline/normalize.test.ts`、`tests/pipeline/diffSnapshots.test.ts`、`tests/pipeline/projectState.test.ts`
 

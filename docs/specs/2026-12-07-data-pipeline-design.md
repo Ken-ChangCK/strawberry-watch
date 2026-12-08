@@ -155,7 +155,7 @@ data/                         (data branch root)
 | `variantQuantityChanged` | 數量改變                                                                                      | 取貨日、from、to     |
 | `productFieldChanged`    | 監控欄位改變：`max_order_quantity`、`price`、`schedule_publish_at`、`status`、描述摘要的 hash | field、from、to      |
 
-- 事件 id = hash(後一個快照的 hash, type, 主體 key)，所以 replay 時 id 相同。
+- 事件 id = hash(觀測時間, 前一個快照的 hash, 後一個快照的 hash, type, 主體 key)。觀測時間來自 observations 紀錄，所以 replay 時 id 相同；納入觀測時間是因為同一組前後 hash 會重複出現（例如釋出 → 售完 → 再釋出 → 再售完），只用 hash 會讓兩次事件 id 相同，導致第二次通知被誤判為已發送。（2026-12-08 於 T3 修正，經使用者同意）
 - 「有貨」「售完」不是事件，而是通知規則或洞察對 `variantQuantityChanged` 的解讀。保留完整的數量變化，才畫得出銷售曲線。
 - 每筆事件帶 `schemaVersion`。事件格式改版時遞增版本，並寫 migration 或用 replay 重建。
 
