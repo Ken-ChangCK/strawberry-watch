@@ -2,11 +2,11 @@
 
 ## 狀態
 
-已核准（2026-12-08），含新依賴 `zod`、`@vitest/coverage-v8`。
+已核准（2026-12-08），含新依賴 `zod`、`@vitest/coverage-v8`。2026-12-08 依 Spec v4 新增 Task 5a（使用者同意）。
 
 ## 來源 Spec
 
-- `docs/specs/2026-12-07-data-pipeline-design.md`（已核准 v3，2026-12-08）
+- `docs/specs/2026-12-07-data-pipeline-design.md`（已核准 v4，2026-12-08）
 - 本 Plan 只拆解實作順序與工作；產品與架構決策以 Spec 為準。
 
 ## 範圍與假設
@@ -63,7 +63,7 @@
 
 ```
 T1 ─┬─ T2 ─┐
-    ├─ T3 ─┼─ T5 ── T6 ── T7 ── T8 ── T11 ── T13
+    ├─ T3 ─┼─ T5 ── T5a ── T6 ── T7 ── T8 ── T11 ── T13
     └─ T4 ─┘                    │
            ├─ T9 ───────────────┤
            └─ T10 ──────────────┘
@@ -74,7 +74,7 @@ T12（ADR）可隨時進行；README 部分在 T8 之後
 |---|---|---|
 | 第一批 | T1 | 依賴與 CI，所有 task 的前置條件 |
 | 第二批（可平行） | T2、T3、T4、T12 | 檔案互不重疊 |
-| 第三批 | T5 | 串起管線的 tracer bullet |
+| 第三批 | T5 → T5a | 串起管線的 tracer bullet；再補上 Spec v4 的開賣結束時間與標題追蹤 |
 | 第四批（可平行） | T6、T9、T10 | T6 修改 `rules.ts` 與 `watch.ts`；T9、T10 只新增各自的 CLI 和模組 |
 | 串行 | T7 → T8 → T11 → T13 | T7、T8 修改 `watch.ts` 與 workflow；T8 牽涉遠端 branch 與資料遷移 |
 
@@ -106,6 +106,7 @@ T12（ADR）可隨時進行；README 部分在 T8 之後
 | AC1 | T6、T13 |
 | AC2 | T7、T13 |
 | AC3、AC4 | T6 |
+| AC4a | T5a、T6（提醒中的開賣時段） |
 | AC5 | T3、T4、T5 |
 | AC6 | T3、T4 |
 | AC7、AC8 | T9 |
@@ -317,6 +318,39 @@ Depends:
 
 - R5、R9、R10、R11、AC5、AC9、AC10、AC11、AC16、Migration（不重發 baseline）
 
+## Task 5a: 追蹤開賣結束時間與商品標題（Spec v4）
+
+Parallel: ❌
+
+Depends:
+
+- Task 5
+
+### 目的
+
+`available_end_time` 改變時產生 `saleEndChanged` 事件，標題改變時產生 `field: "title"` 的欄位變動事件，並發出靜音通知。
+
+### 檔案
+
+- 修改：`src/source/productSchema.ts`（新增 `available_end_time`，nullish ISO 時間）
+- 修改：`src/domain/types.ts`（`ProductView.availableEndTime`；`TrackedFields.title`；新增 `saleEndChanged` 事件；baseline 加上 `availableEndTime`；`ProjectedState.availableEndTime`）
+- 修改：`src/source/parseRawProduct.ts`、`src/pipeline/diffSnapshots.ts`（事件順序：開賣時間 → 開賣結束時間 → 欄位 → 新增 → 數量 → 移除；欄位順序以 `title` 為首）、`src/pipeline/projectState.ts`、`src/pipeline/messages.ts`、`src/pipeline/rules.ts`
+- 測試：`tests/source/parseRawProduct.test.ts`、`tests/pipeline/diffSnapshots.test.ts`、`tests/pipeline/projectState.test.ts`、`tests/pipeline/rules.test.ts`
+
+### 步驟
+
+1. 先寫失敗測試：fixture 的 `available_end_time` 為 null；改成 `2026-12-08T22:00:00.000Z` 時產生 `saleEndChanged`；標題改成「【5盒組】草莓大福8入」時產生 `productFieldChanged`（`field: "title"`）；projection 反映兩者；訊息文字與靜音標記正確（本 task 先在 `planNotifications` 把這兩類標為靜音，其餘分級在 T6 完成）。
+2. 實作。事件 `schemaVersion` 維持 1：目前尚未有正式資料寫入新格式（T8 才切換），不需要 migration。
+
+### 驗證
+
+- 方法：`npm test`、`npm run typecheck`；以 `DATA_DIR=<暫存目錄> npm run watch` 對真實頁面執行一次。
+- 預期：測試通過；實測 baseline 事件含 `availableEndTime` 與新標題。
+
+### Spec Coverage
+
+- AC4a、R4（靜音部分）、事件模型 v4
+
 ## Task 6: 通知規則：開賣前提醒、有貨判斷、通知分級、壅塞
 
 Parallel: ✅
@@ -340,7 +374,7 @@ Depends:
 
 1. 先寫失敗測試（以注入的現在時間）：
    - T−70 分鐘：沒有提醒；T−59：發出 `reminder:<T>:60`；已發過的不重發；T−14：發出 `reminder:<T>:15`；首次得知時已過 T：不補發（AC1）
-   - 提醒內容含 T、倒數、本批取貨日與數量
+   - 提醒內容含 T、倒數、本批取貨日與數量；開賣結束時間已設定時顯示開賣時段起訖（AC4a）
    - T 之前數量 0→5：不發有貨通知（事件仍存在）；T 之後 0→5：發出響鈴的有貨通知（AC3）
    - `saleScheduleChanged`、`productFieldChanged` 為靜音通知（AC4）
    - sale window 內第一次 `blocked`：響鈴的壅塞通知；同一 window 再次 `blocked`：不重發；恢復：靜音通知（AC12a）
@@ -509,7 +543,8 @@ Depends:
 ### 步驟
 
 1. 先寫失敗測試：
-   - 一批開賣：開賣時間、釋出的取貨日與數量、第一個與最後一個售完的觀測時間，附解析度（前後兩次觀測的間隔）
+   - 開賣規律：歷次開賣時間與結束時間、台灣時間的星期與時刻、相鄰兩批的間隔
+   - 一批開賣：開賣時間、開賣結束時間、釋出的取貨日與數量、第一個與最後一個售完的觀測時間，附解析度（前後兩次觀測的間隔）
    - 各取貨日的數量曲線（時間、數量）
    - 退單釋出：次數、有貨到售完的時間
    - 壅塞：sale window 內第一次與最後一次 `blocked`、總時長
