@@ -1,7 +1,7 @@
 import { appendFile, mkdir, readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
-import type { WatchEvent, WatchState } from "./types.js";
+import type { WatchEvent, WatchState } from "src/types.js";
 
 /** 資料夾位置（會 commit 回 repo） */
 const DATA_DIR = path.resolve(import.meta.dirname, "..", "data");

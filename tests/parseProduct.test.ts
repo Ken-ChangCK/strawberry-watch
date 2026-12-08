@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { parseProduct, sliceJsonObject } from "../src/parseProduct.js";
+import { parseProduct, sliceJsonObject } from "src/parseProduct.js";
 
 const fixtureHtml = readFileSync(path.join(import.meta.dirname, "fixtures", "product-page.html"), "utf8");
 

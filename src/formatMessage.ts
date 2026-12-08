@@ -1,4 +1,4 @@
-import type { WatchEvent } from "./types.js";
+import type { WatchEvent } from "src/types.js";
 
 /** 通知與紀錄使用的時區 */
 const DISPLAY_TIME_ZONE = "Asia/Taipei";

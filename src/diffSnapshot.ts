@@ -1,4 +1,4 @@
-import type { ProductSnapshot, WatchEvent } from "./types.js";
+import type { ProductSnapshot, WatchEvent } from "src/types.js";
 
 /** 比對前後兩次商品狀態，產生需要通知與紀錄的事件 */
 export function diffSnapshot(previous: ProductSnapshot | null, current: ProductSnapshot): WatchEvent[] {

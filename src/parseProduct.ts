@@ -1,4 +1,4 @@
-import type { ProductSnapshot, VariantStock } from "./types.js";
+import type { ProductSnapshot, VariantStock } from "src/types.js";
 
 /** Shopline 商品頁把商品資料嵌在這段 inline script 之後 */
 const PRODUCT_MARKER = "app.value('product', ";

@@ -1,9 +1,9 @@
-import { diffSnapshot } from "./diffSnapshot.js";
-import { fetchPageHtml } from "./fetchPage.js";
-import { formatEvent, shouldNotify } from "./formatMessage.js";
-import { sendNotification } from "./notify.js";
-import { parseProduct } from "./parseProduct.js";
-import { appendHistory, loadState, saveState, toHistoryRow, toRawHistoryRow } from "./store.js";
+import { diffSnapshot } from "src/diffSnapshot.js";
+import { fetchPageHtml } from "src/fetchPage.js";
+import { formatEvent, shouldNotify } from "src/formatMessage.js";
+import { sendNotification } from "src/notify.js";
+import { parseProduct } from "src/parseProduct.js";
+import { appendHistory, loadState, saveState, toHistoryRow, toRawHistoryRow } from "src/store.js";
 
 /** 監控的商品頁 */
 const PRODUCT_URL = "https://www.wagashi.com.tw/products/strawberry-dafu";

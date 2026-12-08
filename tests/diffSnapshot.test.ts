@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
-import { diffSnapshot } from "../src/diffSnapshot.js";
-import { formatEvent, formatTaipeiTime, shouldNotify } from "../src/formatMessage.js";
-import { toHistoryRow } from "../src/store.js";
-import type { ProductSnapshot } from "../src/types.js";
+import { diffSnapshot } from "src/diffSnapshot.js";
+import { formatEvent, formatTaipeiTime, shouldNotify } from "src/formatMessage.js";
+import { toHistoryRow } from "src/store.js";
+import type { ProductSnapshot } from "src/types.js";
 
 const base: ProductSnapshot = {
   title: "草莓大福8入",
