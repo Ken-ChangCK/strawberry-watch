@@ -1,3 +1,5 @@
 node_modules/
 .env
 coverage/
+# 觀測資料存放在 data branch（workflow checkout 到 ./data），不 commit 到 main
+data/

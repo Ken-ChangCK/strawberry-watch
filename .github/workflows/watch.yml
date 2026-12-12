@@ -1,10 +1,19 @@
 name: watch
 
 on:
-  schedule:
-    # GitHub cron 最短 5 分鐘，尖峰時段可能延遲
-    - cron: "*/5 * * * *"
+  # 主要觸發：cron-job.org 每 15 分鐘呼叫 workflow_dispatch（trigger=external），見 docs/setup/external-trigger.md
   workflow_dispatch:
+    inputs:
+      trigger:
+        description: 觸發來源（外部排程使用 external）
+        type: choice
+        options:
+          - manual
+          - external
+        default: manual
+  # 備援：GitHub 原生排程（實測常延遲或不觸發），與外部排程的第 2、17、32、47 分錯開
+  schedule:
+    - cron: "9,24,39,54 * * * *"
 
 permissions:
   contents: write
@@ -16,9 +25,16 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # 開賣時段加速迴圈最長 75 分鐘（MAX_SESSION_MS），加上安裝時間
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
+
+      - name: Checkout data branch
+        uses: actions/checkout@v5
+        with:
+          ref: data
+          path: data
 
       - uses: actions/setup-node@v5
         with:
@@ -42,21 +58,20 @@ jobs:
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: npx playwright install-deps chromium
 
-      - name: Check stock
-        run: npm start
+      - name: Configure data branch commit author
+        working-directory: data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      # 觀測、寫入資料並 commit + push 到 data branch（加速迴圈中每 5 分鐘一次，結束時一次）
+      - name: Watch
+        run: npm run watch
         env:
+          DATA_DIR: data
+          DATA_GIT_PERSIST: "true"
+          TRIGGER: ${{ inputs.trigger }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
 
-      - name: Commit data
-        run: |
-          git add data
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore(data): update stock state"
-          git pull --rebase
-          git push
+      # TODO: T10 完成後在此加入 insights 步驟
