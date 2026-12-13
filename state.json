@@ -1,0 +1,44 @@
+{
+  "lastHash": "71604a49e70cfacb65baff5cee953358f8641295e37c8dc575cc991020b95801",
+  "lastObservedAt": "2026-12-13T04:52:42.595Z",
+  "availableStartTime": "2026-12-12T10:00:00.000Z",
+  "availableEndTime": "2026-12-12T22:00:00.000Z",
+  "fields": {
+    "title": "【5盒組】草莓大福8入",
+    "maxOrderQuantity": 2,
+    "priceCents": 650,
+    "schedulePublishAt": "2027-04-01T10:00:00.000Z",
+    "status": "active",
+    "summaryHash": "d5ff9336dd221967"
+  },
+  "variants": {
+    "6b12308c51e8f6000f7d2871": {
+      "name": "12/14 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d2873": {
+      "name": "12/15 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d2875": {
+      "name": "12/16 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d2877": {
+      "name": "12/17 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d2879": {
+      "name": "12/18 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d287b": {
+      "name": "12/19 / 5",
+      "quantity": 0
+    },
+    "6b12308c51e8f6000f7d287d": {
+      "name": "12/20 / 5",
+      "quantity": 0
+    }
+  }
+}
