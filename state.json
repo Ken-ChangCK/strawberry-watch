@@ -1,8 +1,8 @@
 {
-  "lastHash": "f32c6a5abaaff5654adfcb82c7a1bcdfa83adf100d8a8934fc779c3ffba053ce",
-  "lastObservedAt": "2026-12-17T08:20:09.668Z",
-  "availableStartTime": "2026-12-17T10:00:00.000Z",
-  "availableEndTime": "2026-12-17T22:00:00.000Z",
+  "lastHash": "cfae1866678fae816b0357ef0b41c795370655b30026481ecef88ce9e24f2f82",
+  "lastObservedAt": "2026-12-17T15:14:22.564Z",
+  "availableStartTime": "2026-12-18T10:00:00.000Z",
+  "availableEndTime": "2026-12-18T22:00:00.000Z",
   "fields": {
     "title": "【5盒組】草莓大福8入",
     "maxOrderQuantity": 2,
@@ -14,11 +14,55 @@
   "variants": {
     "6b12308c51e8f6000f7d287b": {
       "name": "12/19 / 5",
-      "quantity": 60
+      "quantity": 10
     },
     "6b12308c51e8f6000f7d287d": {
       "name": "12/20 / 5",
       "quantity": 0
+    },
+    "6b23b2e835fd4b00098522be": {
+      "name": "12/21 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522bf": {
+      "name": "12/22 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c0": {
+      "name": "12/23 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c1": {
+      "name": "12/24 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c2": {
+      "name": "12/25 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c3": {
+      "name": "12/26 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c4": {
+      "name": "12/27 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c5": {
+      "name": "12/28 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c6": {
+      "name": "12/29 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c7": {
+      "name": "12/30 / 5",
+      "quantity": 72
+    },
+    "6b23b2e835fd4b00098522c8": {
+      "name": "12/31 / 5",
+      "quantity": 72
     }
   }
 }
