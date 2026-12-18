@@ -1,6 +1,6 @@
 {
-  "lastHash": "6bb1fdea8237813ba6fc265e0f8c8aefd8508a4eab1c635ec0c68220c825a445",
-  "lastObservedAt": "2026-12-18T08:43:31.799Z",
+  "lastHash": "4cac84b8a716576d080919587a229d6262ee8f25788f035bc0e52536cf2bad77",
+  "lastObservedAt": "2026-12-18T15:26:02.394Z",
   "availableStartTime": "2026-12-18T10:00:00.000Z",
   "availableEndTime": "2026-12-18T22:00:00.000Z",
   "fields": {
@@ -14,51 +14,51 @@
   "variants": {
     "6b12308c51e8f6000f7d287d": {
       "name": "12/20 / 5",
-      "quantity": 76
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522be": {
       "name": "12/21 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522bf": {
       "name": "12/22 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c0": {
       "name": "12/23 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c1": {
       "name": "12/24 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c2": {
       "name": "12/25 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c3": {
       "name": "12/26 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c4": {
       "name": "12/27 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c5": {
       "name": "12/28 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c6": {
       "name": "12/29 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c7": {
       "name": "12/30 / 5",
-      "quantity": 96
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c8": {
       "name": "12/31 / 5",
-      "quantity": 96
+      "quantity": 0
     }
   }
 }
