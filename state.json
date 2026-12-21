@@ -1,6 +1,6 @@
 {
-  "lastHash": "48b3e02f55ea1d5a57031210568637ced4c099a0bb7129aa90c4e70694c15762",
-  "lastObservedAt": "2026-12-21T09:37:30.500Z",
+  "lastHash": "92095c95aa1e4f0ae6ea096772ce5cfddaf1ec51a4f6cab32dedfecfc19ecfbd",
+  "lastObservedAt": "2026-12-21T10:00:30.433Z",
   "availableStartTime": "2026-12-21T10:00:00.000Z",
   "availableEndTime": "2026-12-21T22:00:00.000Z",
   "fields": {
@@ -14,7 +14,7 @@
   "variants": {
     "6b23b2e835fd4b00098522c0": {
       "name": "12/23 / 5",
-      "quantity": 20
+      "quantity": 0
     },
     "6b23b2e835fd4b00098522c1": {
       "name": "12/24 / 5",
