@@ -1,8 +1,8 @@
 {
-  "lastHash": "0a327547cd0f6d50587867b6bdfb5296f14a77124eea860c2b9ecd96db1ca698",
-  "lastObservedAt": "2026-12-27T12:02:05.049Z",
-  "availableStartTime": "2026-12-27T10:00:00.000Z",
-  "availableEndTime": "2026-12-27T22:00:00.000Z",
+  "lastHash": "976e81b527337cb6fa3804adcd4f8d43a422f32c9afc51a3e86baa7af6edd800",
+  "lastObservedAt": "2026-12-28T09:42:04.106Z",
+  "availableStartTime": "2026-12-28T10:00:00.000Z",
+  "availableEndTime": "2026-12-28T22:00:00.000Z",
   "fields": {
     "title": "【5盒組】草莓大福8入",
     "maxOrderQuantity": 2,
@@ -12,16 +12,72 @@
     "summaryHash": "4db7ef5b4740475a"
   },
   "variants": {
-    "6b23b2e835fd4b00098522c6": {
-      "name": "12/29 / 5",
-      "quantity": 0
-    },
     "6b23b2e835fd4b00098522c7": {
       "name": "12/30 / 5",
-      "quantity": 0
+      "quantity": 51
     },
     "6b23b2e835fd4b00098522c8": {
       "name": "12/31 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4475": {
+      "name": "01/01 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4476": {
+      "name": "01/02 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4477": {
+      "name": "01/03 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4478": {
+      "name": "01/04 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4479": {
+      "name": "01/05 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447a": {
+      "name": "01/06 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447b": {
+      "name": "01/07 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447c": {
+      "name": "01/08 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447d": {
+      "name": "01/09 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447e": {
+      "name": "01/10 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb447f": {
+      "name": "01/11 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4480": {
+      "name": "01/12 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4481": {
+      "name": "01/13 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4482": {
+      "name": "01/14 / 5",
+      "quantity": 0
+    },
+    "6b320f025ea44f000bfb4483": {
+      "name": "01/15 / 5",
       "quantity": 0
     }
   }
